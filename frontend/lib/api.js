@@ -1,4 +1,4 @@
-/** Calls to the KisanMitra backend. */
+/** Calls to the Soils backend. */
 import { getAccessToken } from "@/lib/auth";
 
 export const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";

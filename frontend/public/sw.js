@@ -1,4 +1,4 @@
-// KisanMitra service worker: keeps the app shell available offline.
+// Soils service worker: keeps the app shell available offline.
 // API calls (another origin) are never cached here; the app handles those itself.
 const CACHE = "km-shell-v2";
 const SHELL = ["/", "/chat", "/diagnose", "/weather", "/manifest.webmanifest", "/icons/icon-192.png"];

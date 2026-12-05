@@ -1,7 +1,7 @@
-// k6 load test for the KisanMitra API.
+// k6 load test for the Soils API.
 //
-//   k6 run loadtest/kisanmitra.js                              # default: ramp to 50 users
-//   k6 run -e BASE_URL=https://api.example.com -e PROFILE=smoke loadtest/kisanmitra.js
+//   k6 run loadtest/soils.js                              # default: ramp to 50 users
+//   k6 run -e BASE_URL=https://api.example.com -e PROFILE=smoke loadtest/soils.js
 //
 // Profiles: smoke (2 users, 30s), load (ramp to 50 users, ~4 min), stress (ramp to 150).
 // Point it at a backend started with LLM_PROVIDERS=mock to measure our own stack (DB, search,

@@ -1,4 +1,4 @@
-# KisanMitra
+# Soils
 
 Farm advice for small farmers, in Tamil, Hindi and English. Farmers ask questions by text or
 voice and get short answers from ICAR/NIPHM and TNAU crop guides with page citations, check a
@@ -26,6 +26,20 @@ Supabase phone login · Open-Meteo · Docker · GitHub Actions · k6
 | Login | Supabase phone OTP; each farmer profile belongs to one login; `/admin` needs an admin key or admin phone |
 | Quality | 35 backend tests (SQLite and Postgres in CI), 100-question evaluation set, k6 load test |
 
+## Measured results (5 Dec 2026, local Mac)
+
+| What | Result |
+|---|---|
+| Search, 94 farming questions (en/ta/hi) | right guide in top 4: **100%**; ranked first: **96.8%**; expected topic in sources: **96.8%** |
+| Answers (Gemini 3.5 Flash-Lite), 100 questions | cite a source: **90.4%**; ≤160 words: **100%**; off-topic declined: **100%**; no dose missing from sources: **100%** |
+| Tamil / Hindi answers | cite a source: **100% / 90%**; right guide first: **100% / 100%** |
+| Leaf model (38 classes, leaf-grouped test split) | **99.4%** accuracy, 17 MB ONNX, ~7 ms per photo on CPU |
+| Load test, 50 users, mock LLM | 1,200 questions, **0 failures**; search + database adds ~20-40 ms per question |
+| Cached answer | ~12 ms instead of 4-10 s |
+
+One off-topic question ("which mobile phone should I buy?") still gets a weakly matching source;
+the model declines it anyway.
+
 ## Run it locally
 
 You need Python 3.11+, Node 20+ and Postgres 16+ with pgvector (Docker, or Homebrew on a Mac).
@@ -42,8 +56,8 @@ Or with Homebrew (no Docker), which is how the dev Mac is set up:
 
 ```bash
 brew install postgresql@18 pgvector && brew services start postgresql@18
-psql -d postgres -c "CREATE ROLE kisan LOGIN PASSWORD 'kisan';" -c "CREATE DATABASE kisanmitra OWNER kisan;"
-psql -d kisanmitra -c "CREATE EXTENSION vector;"
+psql -d postgres -c "CREATE ROLE soils LOGIN PASSWORD 'soils';" -c "CREATE DATABASE soils OWNER soils;"
+psql -d soils -c "CREATE EXTENSION vector;"
 ```
 
 (Homebrew's pgvector is built for Postgres 18+, not 17.)
@@ -144,7 +158,7 @@ plus 6 off-topic questions that should be declined. Results go to `eval/results/
 brew install k6
 # start a backend that uses the mock model so you measure the app, not Gemini quota:
 LLM_PROVIDERS=mock uvicorn app.main:app --port 8001 --workers 2   # from backend/
-k6 run -e BASE_URL=http://localhost:8001 -e PROFILE=load loadtest/kisanmitra.js
+k6 run -e BASE_URL=http://localhost:8001 -e PROFILE=load loadtest/soils.js
 ```
 
 Profiles: `smoke` (2 users), `load` (ramp to 50 users), `stress` (ramp to 150).
@@ -153,7 +167,7 @@ Profiles: `smoke` (2 users), `load` (ramp to 50 users), `stress` (ramp to 150).
 
 ```bash
 cd backend && source .venv/bin/activate && pytest -q          # SQLite, no model downloads
-TEST_DATABASE_URL=postgresql+psycopg://kisan:kisan@localhost:5432/kisanmitra_test pytest -q
+TEST_DATABASE_URL=postgresql+psycopg://soils:soils@localhost:5432/soils_test pytest -q
 cd frontend && npm run build
 ```
 

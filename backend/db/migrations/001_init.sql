@@ -1,4 +1,4 @@
--- KisanMitra schema. Runs automatically in docker compose, and in the Supabase SQL editor.
+-- Soils schema. Runs automatically in docker compose, and in the Supabase SQL editor.
 CREATE EXTENSION IF NOT EXISTS vector;
 
 CREATE TABLE IF NOT EXISTS farmers (

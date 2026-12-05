@@ -1,4 +1,4 @@
-"""KisanMitra API entry point. Run: uvicorn app.main:app --reload"""
+"""Soils API entry point. Run: uvicorn app.main:app --reload"""
 import asyncio
 import logging
 import threading
@@ -15,7 +15,7 @@ from app.routers import admin, ask, conversations, diagnose, farmers, feedback, 
 logging.basicConfig(level=logging.INFO)
 
 
-log = logging.getLogger("kisanmitra")
+log = logging.getLogger("soils")
 
 
 @asynccontextmanager
@@ -45,7 +45,7 @@ async def lifespan(_: FastAPI):
     stop.set()
 
 
-app = FastAPI(title="KisanMitra API", version="0.1.0", lifespan=lifespan)
+app = FastAPI(title="Soils API", version="0.1.0", lifespan=lifespan)
 
 app.add_middleware(
     CORSMiddleware,

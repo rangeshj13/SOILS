@@ -26,17 +26,17 @@ jobs:
       db:
         image: pgvector/pgvector:pg16
         env:
-          POSTGRES_USER: kisan
-          POSTGRES_PASSWORD: kisan
-          POSTGRES_DB: kisanmitra_test
+          POSTGRES_USER: soils
+          POSTGRES_PASSWORD: soils
+          POSTGRES_DB: soils_test
         ports: ["5432:5432"]
         options: >-
-          --health-cmd "pg_isready -U kisan -d kisanmitra_test" --health-interval 5s --health-retries 10
+          --health-cmd "pg_isready -U soils -d soils_test" --health-interval 5s --health-retries 10
     defaults:
       run:
         working-directory: backend
     env:
-      TEST_DATABASE_URL: postgresql+psycopg://kisan:kisan@localhost:5432/kisanmitra_test
+      TEST_DATABASE_URL: postgresql+psycopg://soils:soils@localhost:5432/soils_test
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

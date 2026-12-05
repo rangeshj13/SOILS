@@ -188,6 +188,6 @@ def advice(label: str, confidence: float, unsupported_crop: str | None = None) -
     if label.lower().endswith("healthy"):
         return "The leaf looks healthy. Keep checking your plants every few days."
     return (
-        f"This looks like {label.split(': ', 1)[-1]}. Ask KisanMitra what to do about it, "
+        f"This looks like {label.split(': ', 1)[-1]}. Ask Soils what to do about it, "
         "and confirm with your KVK before spraying anything."
     )

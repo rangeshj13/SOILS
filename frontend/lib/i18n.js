@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 /** UI text in English, Tamil and Hindi. Answers are translated by the backend. */
 const STRINGS = {
   en: {
-    appName: "KisanMitra",
+    appName: "Soils",
     setupTitle: "Let's set up your farm",
     setupSub: "Answers from TNAU and ICAR crop guides, in your language.",
     language: "Language",
@@ -24,7 +24,7 @@ const STRINGS = {
     ask: "Ask",
     cropDoctor: "Crop Doctor",
     weather: "Weather",
-    askTitle: "Ask KisanMitra",
+    askTitle: "Ask Soils",
     online: "Online",
     offline: "Offline",
     typeQuestion: "Type your question…",
@@ -78,7 +78,7 @@ const STRINGS = {
     cropOfPhoto: "Crop in the photo",
   },
   ta: {
-    appName: "கிசான்மித்ரா",
+    appName: "சாயில்ஸ்",
     setupTitle: "உங்கள் பண்ணை விவரங்கள்",
     setupSub: "TNAU மற்றும் ICAR வழிகாட்டிகளிலிருந்து, உங்கள் மொழியில் பதில்கள்.",
     language: "மொழி",
@@ -97,7 +97,7 @@ const STRINGS = {
     ask: "கேள்",
     cropDoctor: "பயிர் மருத்துவர்",
     weather: "வானிலை",
-    askTitle: "கிசான்மித்ராவிடம் கேளுங்கள்",
+    askTitle: "சாயில்ஸிடம் கேளுங்கள்",
     online: "இணையத்தில்",
     offline: "இணையம் இல்லை",
     typeQuestion: "உங்கள் கேள்வியை எழுதுங்கள்…",
@@ -151,7 +151,7 @@ const STRINGS = {
     cropOfPhoto: "படத்தில் உள்ள பயிர்",
   },
   hi: {
-    appName: "किसानमित्र",
+    appName: "सॉइल्स",
     setupTitle: "अपने खेत की जानकारी दें",
     setupSub: "TNAU और ICAR फसल गाइड से, आपकी भाषा में जवाब।",
     language: "भाषा",
@@ -170,7 +170,7 @@ const STRINGS = {
     ask: "पूछें",
     cropDoctor: "फसल डॉक्टर",
     weather: "मौसम",
-    askTitle: "किसानमित्र से पूछें",
+    askTitle: "सॉइल्स से पूछें",
     online: "ऑनलाइन",
     offline: "ऑफ़लाइन",
     typeQuestion: "अपना सवाल लिखें…",

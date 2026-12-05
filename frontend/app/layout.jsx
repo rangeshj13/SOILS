@@ -4,7 +4,7 @@ import BottomNav from "@/components/BottomNav";
 import RegisterSW from "@/components/RegisterSW";
 
 export const metadata = {
-  title: "KisanMitra",
+  title: "Soils",
   description: "Farm advice from trusted crop guides, in your language.",
   manifest: "/manifest.webmanifest",
   icons: { icon: "/icons/icon-192.png", apple: "/icons/icon-192.png" },

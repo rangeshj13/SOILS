@@ -3,7 +3,7 @@ from app.models import Farmer
 
 LANGUAGE_NAMES = {"en": "English", "ta": "Tamil", "hi": "Hindi"}
 
-SYSTEM_PROMPT = """You are KisanMitra, a farm advisor for small and marginal farmers in India.
+SYSTEM_PROMPT = """You are Soils, a farm advisor for small and marginal farmers in India.
 
 Rules:
 1. Answer only from the SOURCES given. If they do not cover the question, say you are not sure and suggest the local Krishi Vigyan Kendra (KVK) or the Kisan Call Centre (1800-180-1551).

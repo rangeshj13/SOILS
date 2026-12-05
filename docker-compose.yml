@@ -2,16 +2,16 @@ services:
   db:
     image: pgvector/pgvector:pg16
     environment:
-      POSTGRES_USER: kisan
-      POSTGRES_PASSWORD: kisan
-      POSTGRES_DB: kisanmitra
+      POSTGRES_USER: soils
+      POSTGRES_PASSWORD: soils
+      POSTGRES_DB: soils
     ports:
       - "5432:5432"
     volumes:
       - pgdata:/var/lib/postgresql/data
       - ./backend/db/migrations:/docker-entrypoint-initdb.d:ro
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U kisan -d kisanmitra"]
+      test: ["CMD-SHELL", "pg_isready -U soils -d soils"]
       interval: 5s
       timeout: 3s
       retries: 10
@@ -22,7 +22,7 @@ services:
       - path: ./backend/.env
         required: false
     environment:
-      DATABASE_URL: postgresql+psycopg://kisan:kisan@db:5432/kisanmitra
+      DATABASE_URL: postgresql+psycopg://soils:soils@db:5432/soils
       AUTO_CREATE_TABLES: "false"
       OLLAMA_URL: http://host.docker.internal:11434
     ports:
@@ -40,7 +40,7 @@ services:
       - path: ./backend/.env
         required: false
     environment:
-      DATABASE_URL: postgresql+psycopg://kisan:kisan@db:5432/kisanmitra
+      DATABASE_URL: postgresql+psycopg://soils:soils@db:5432/soils
       AUTO_CREATE_TABLES: "false"
     volumes:
       - uploads:/app/uploads

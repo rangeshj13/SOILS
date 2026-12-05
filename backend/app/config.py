@@ -7,7 +7,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
-    database_url: str = "postgresql+psycopg://kisan:kisan@localhost:5432/kisanmitra"
+    database_url: str = "postgresql+psycopg://soils:soils@localhost:5432/soils"
     auto_create_tables: bool = True  # dev convenience; use db/migrations in production
 
     cors_origins: str = "http://localhost:3000"

@@ -1,6 +1,6 @@
 {
-  "name": "KisanMitra",
-  "short_name": "KisanMitra",
+  "name": "Soils",
+  "short_name": "Soils",
   "description": "Farm advice from trusted crop guides, in your language.",
   "start_url": "/chat",
   "display": "standalone",
