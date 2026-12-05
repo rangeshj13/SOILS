@@ -1,0 +1,13 @@
+{
+  "name": "soils",
+  "version": "1.0.0",
+  "description": "Farm advice for small farmers, in Tamil, Hindi and English. Farmers ask questions by text or voice and get short answers from ICAR/NIPHM and TNAU crop guides with page citations, check a leaf photo for disease, and get weather-based farm advice. Built to work on cheap phones and weak networks.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
