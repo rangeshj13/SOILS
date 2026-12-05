@@ -1,5 +1,6 @@
 "use client";
 
+import "@/lib/storageMigration";
 import { useEffect, useState } from "react";
 
 /** UI text in English, Tamil and Hindi. Answers are translated by the backend. */
@@ -231,14 +232,14 @@ export const LANGUAGES = [
   { id: "hi", label: "हिन्दी" },
 ];
 
-const KEY = "km_lang";
+const KEY = "soils_lang";
 
 /** @param {string} lang */
 export function setLang(lang) {
   try {
     localStorage.setItem(KEY, lang);
   } catch {}
-  window.dispatchEvent(new Event("km-lang"));
+  window.dispatchEvent(new Event("soils-lang"));
 }
 
 function getLang() {
@@ -255,8 +256,8 @@ export function useT() {
   useEffect(() => {
     setL(getLang());
     const on = () => setL(getLang());
-    window.addEventListener("km-lang", on);
-    return () => window.removeEventListener("km-lang", on);
+    window.addEventListener("soils-lang", on);
+    return () => window.removeEventListener("soils-lang", on);
   }, []);
   const t = (/** @type {string} */ key) => STRINGS[lang]?.[key] ?? STRINGS.en[key] ?? key;
   return { t, lang };

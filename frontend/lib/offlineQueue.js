@@ -3,7 +3,7 @@
  * when the phone comes back online. Each keeps its client_id, so a resend never
  * creates a duplicate answer on the server.
  */
-const KEY = "km_queue";
+const KEY = "soils_queue";
 
 /** @typedef {{clientId: string, question: string, conversationId: string|null, queuedAt: number}} QueuedQuestion */
 

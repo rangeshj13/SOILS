@@ -8,7 +8,7 @@ import { getWeather } from "@/lib/api";
 import { getFarmer } from "@/lib/farmer";
 import { useT } from "@/lib/i18n";
 
-const SAVED_KEY = "km_weather";
+const SAVED_KEY = "soils_weather";
 
 const TIP_STYLE = {
   rain: { icon: "drop", bg: "var(--blue-bg)", color: "var(--blue)" },

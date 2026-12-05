@@ -13,7 +13,7 @@ import { useT } from "@/lib/i18n";
 import { dequeue, enqueue, readQueue } from "@/lib/offlineQueue";
 import { useSpeechInput, useSpeechOutput } from "@/lib/voice";
 
-const CONV_KEY = "km_conversation";
+const CONV_KEY = "soils_conversation";
 
 const newId = () =>
   typeof crypto !== "undefined" && crypto.randomUUID ? crypto.randomUUID() : `${Date.now()}-${Math.random()}`;

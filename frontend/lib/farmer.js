@@ -1,5 +1,6 @@
 /** The farmer profile, kept on the phone so the app opens straight to chat. */
-const KEY = "km_farmer";
+import "@/lib/storageMigration";
+const KEY = "soils_farmer";
 
 /** @returns {{id: string, name: string, language: string, district?: string, crops: string[]} | null} */
 export function getFarmer() {
