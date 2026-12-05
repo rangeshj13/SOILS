@@ -1,0 +1,26 @@
+### Try the API from VS Code with the REST Client extension (click "Send Request").
+@api = http://localhost:8000
+
+### Health
+GET {{api}}/health
+
+### Create a farmer (copy the "id" from the response into @farmer below)
+POST {{api}}/farmers
+Content-Type: application/json
+
+{"name": "Murugan", "language": "ta", "district": "Coimbatore", "crops": ["Tomato", "Paddy"]}
+
+###
+@farmer = paste-farmer-id-here
+
+### Ask a question (streams Server-Sent Events)
+POST {{api}}/ask
+Content-Type: application/json
+
+{"farmer_id": "{{farmer}}", "question": "Why are my tomato leaves curling?", "client_id": "demo-1"}
+
+### Weather advice
+GET {{api}}/weather/advice?farmer_id={{farmer}}
+
+### Metrics
+GET {{api}}/admin/metrics

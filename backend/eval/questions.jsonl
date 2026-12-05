@@ -1,0 +1,100 @@
+{"id": "q001", "lang": "en", "question": "How do I control whitefly on my tomato plants?", "expect_guide": "Tomato", "keywords": ["whitefly"]}
+{"id": "q002", "lang": "en", "question": "My tomato leaves are curling upwards and the plant is stunted. What is it?", "expect_guide": "Tomato", "keywords": ["leaf curl"]}
+{"id": "q003", "lang": "en", "question": "How to manage early blight in tomato?", "expect_guide": "Tomato", "keywords": ["early blight"]}
+{"id": "q004", "lang": "en", "question": "What should I do about late blight in tomato during cool wet weather?", "expect_guide": "Tomato", "keywords": ["late blight"]}
+{"id": "q005", "lang": "en", "question": "Tomato seedlings are collapsing in the nursery, how to prevent damping off?", "expect_guide": "Tomato", "keywords": ["damping off", "damping-off"]}
+{"id": "q006", "lang": "en", "question": "How do I stop bacterial wilt in tomato?", "expect_guide": "Tomato", "keywords": ["bacterial wilt"]}
+{"id": "q007", "lang": "en", "question": "How to use yellow sticky traps in a tomato field?", "expect_guide": "Tomato", "keywords": ["yellow sticky"]}
+{"id": "q008", "lang": "en", "question": "Serpentine lines on tomato leaves – how to control leaf miner?", "expect_guide": "Tomato", "keywords": ["leaf miner"]}
+{"id": "q009", "lang": "en", "question": "Root knot nematode in tomato, what are the management practices?", "expect_guide": "Tomato", "keywords": ["root knot", "nematode"]}
+{"id": "q010", "lang": "en", "question": "How to apply Trichoderma for tomato nursery?", "expect_guide": "Tomato", "keywords": ["trichoderma"]}
+{"id": "q011", "lang": "en", "question": "How to control thrips in chilli?", "expect_guide": "Chilli", "keywords": ["thrips"]}
+{"id": "q012", "lang": "en", "question": "Chilli leaves curl downwards due to mites, what to do?", "expect_guide": "Chilli", "keywords": ["mite"]}
+{"id": "q013", "lang": "en", "question": "Fruits of chilli show anthracnose and die back. How to manage?", "expect_guide": "Chilli", "keywords": ["anthracnose", "die back"]}
+{"id": "q014", "lang": "en", "question": "White powder on underside of chilli leaves — powdery mildew control?", "expect_guide": "Chilli", "keywords": ["powdery mildew"]}
+{"id": "q015", "lang": "en", "question": "How to manage aphids on chilli?", "expect_guide": "Chilli", "keywords": ["aphid"]}
+{"id": "q016", "lang": "en", "question": "Cercospora leaf spot in chilli management", "expect_guide": "Chilli", "keywords": ["cercospora"]}
+{"id": "q017", "lang": "en", "question": "Bacterial leaf spot of chilli, how to prevent?", "expect_guide": "Chilli", "keywords": ["bacterial leaf spot"]}
+{"id": "q018", "lang": "en", "question": "Damping off in chilli nursery – what to do?", "expect_guide": "Chilli", "keywords": ["damping off", "damping-off"]}
+{"id": "q019", "lang": "en", "question": "Is neem useful against chilli pests?", "expect_guide": "Chilli", "keywords": ["neem"]}
+{"id": "q020", "lang": "en", "question": "How to control yellow stem borer in paddy?", "expect_guide": "Rice", "keywords": ["stem borer"]}
+{"id": "q021", "lang": "en", "question": "Brown planthopper is attacking my rice, what is the management?", "expect_guide": "Rice", "keywords": ["planthopper"]}
+{"id": "q022", "lang": "en", "question": "Silver shoot in rice caused by gall midge, how to manage?", "expect_guide": "Rice", "keywords": ["gall midge"]}
+{"id": "q023", "lang": "en", "question": "How to manage rice leaf folder?", "expect_guide": "Rice", "keywords": ["leaf folder"]}
+{"id": "q024", "lang": "en", "question": "Rice blast disease symptoms and control", "expect_guide": "Rice", "keywords": ["blast"]}
+{"id": "q025", "lang": "en", "question": "How to manage sheath blight in paddy?", "expect_guide": "Rice", "keywords": ["sheath blight"]}
+{"id": "q026", "lang": "en", "question": "Bacterial leaf blight in rice – what should a farmer do?", "expect_guide": "Rice", "keywords": ["bacterial leaf blight"]}
+{"id": "q027", "lang": "en", "question": "How to control rice hispa?", "expect_guide": "Rice", "keywords": ["hispa"]}
+{"id": "q028", "lang": "en", "question": "What is the economic threshold level for stem borer in rice?", "expect_guide": "Rice", "keywords": ["etl", "economic threshold"]}
+{"id": "q029", "lang": "en", "question": "How many pheromone traps per hectare for rice stem borer?", "expect_guide": "Rice", "keywords": ["pheromone"]}
+{"id": "q030", "lang": "en", "question": "How to control rats in paddy fields?", "expect_guide": "Rice", "keywords": ["rat"]}
+{"id": "q031", "lang": "en", "question": "How to manage pink bollworm in cotton?", "expect_guide": "Cotton", "keywords": ["pink bollworm"]}
+{"id": "q032", "lang": "en", "question": "Whitefly on cotton – control measures?", "expect_guide": "Cotton", "keywords": ["whitefly"]}
+{"id": "q033", "lang": "en", "question": "Jassids are making cotton leaves red and cup shaped. What to do?", "expect_guide": "Cotton", "keywords": ["jassid"]}
+{"id": "q034", "lang": "en", "question": "How to control mealybug in cotton?", "expect_guide": "Cotton", "keywords": ["mealybug"]}
+{"id": "q035", "lang": "en", "question": "Spotted bollworm management in cotton", "expect_guide": "Cotton", "keywords": ["spotted bollworm"]}
+{"id": "q036", "lang": "en", "question": "Cotton leaf curl virus symptoms and management", "expect_guide": "Cotton", "keywords": ["leaf curl"]}
+{"id": "q037", "lang": "en", "question": "Cotton plants are wilting, how to manage wilt?", "expect_guide": "Cotton", "keywords": ["wilt"]}
+{"id": "q038", "lang": "en", "question": "Grey mildew on cotton leaves", "expect_guide": "Cotton", "keywords": ["grey mildew"]}
+{"id": "q039", "lang": "en", "question": "Bacterial blight of cotton control", "expect_guide": "Cotton", "keywords": ["bacterial blight"]}
+{"id": "q040", "lang": "en", "question": "Which trap crops can be grown with cotton?", "expect_guide": "Cotton", "keywords": ["trap crop"]}
+{"id": "q041", "lang": "en", "question": "How to manage banana bunchy top virus?", "expect_guide": "Banana", "keywords": ["bunchy top"]}
+{"id": "q042", "lang": "en", "question": "Sigatoka leaf spot in banana, what to do?", "expect_guide": "Banana", "keywords": ["sigatoka"]}
+{"id": "q043", "lang": "en", "question": "Panama wilt in banana management", "expect_guide": "Banana", "keywords": ["panama", "fusarium"]}
+{"id": "q044", "lang": "en", "question": "How to control rhizome weevil in banana?", "expect_guide": "Banana", "keywords": ["rhizome weevil", "weevil"]}
+{"id": "q045", "lang": "en", "question": "Banana stem weevil control", "expect_guide": "Banana", "keywords": ["stem weevil", "weevil"]}
+{"id": "q046", "lang": "en", "question": "Nematodes in banana roots, how to manage?", "expect_guide": "Banana", "keywords": ["nematode"]}
+{"id": "q047", "lang": "en", "question": "Banana fruit thrips damage, what to do?", "expect_guide": "Banana", "keywords": ["thrips"]}
+{"id": "q048", "lang": "en", "question": "Bract mosaic virus in banana", "expect_guide": "Banana", "keywords": ["bract mosaic"]}
+{"id": "q049", "lang": "en", "question": "How to select healthy banana suckers for planting?", "expect_guide": "Banana", "keywords": ["sucker"]}
+{"id": "q050", "lang": "en", "question": "How to control leaf miner in groundnut?", "expect_guide": "Groundnut", "keywords": ["leaf miner"]}
+{"id": "q051", "lang": "en", "question": "Tikka leaf spot disease in groundnut", "expect_guide": "Groundnut", "keywords": ["tikka", "leaf spot"]}
+{"id": "q052", "lang": "en", "question": "Rust on groundnut leaves, management?", "expect_guide": "Groundnut", "keywords": ["rust"]}
+{"id": "q053", "lang": "en", "question": "Collar rot in groundnut seedlings", "expect_guide": "Groundnut", "keywords": ["collar rot"]}
+{"id": "q054", "lang": "en", "question": "Stem rot of groundnut, how to manage?", "expect_guide": "Groundnut", "keywords": ["stem rot"]}
+{"id": "q055", "lang": "en", "question": "White grub attacking groundnut roots", "expect_guide": "Groundnut", "keywords": ["white grub"]}
+{"id": "q056", "lang": "en", "question": "Red hairy caterpillar in groundnut control", "expect_guide": "Groundnut", "keywords": ["red hairy caterpillar"]}
+{"id": "q057", "lang": "en", "question": "Spodoptera in groundnut – what to do?", "expect_guide": "Groundnut", "keywords": ["spodoptera"]}
+{"id": "q058", "lang": "en", "question": "Bud necrosis disease in groundnut", "expect_guide": "Groundnut", "keywords": ["bud necrosis"]}
+{"id": "q059", "lang": "en", "question": "How to control early shoot borer in sugarcane?", "expect_guide": "Sugarcane", "keywords": ["early shoot borer"]}
+{"id": "q060", "lang": "en", "question": "Internode borer management in sugarcane", "expect_guide": "Sugarcane", "keywords": ["internode borer"]}
+{"id": "q061", "lang": "en", "question": "Woolly aphid on sugarcane leaves", "expect_guide": "Sugarcane", "keywords": ["woolly aphid"]}
+{"id": "q062", "lang": "en", "question": "Red rot disease of sugarcane", "expect_guide": "Sugarcane", "keywords": ["red rot"]}
+{"id": "q063", "lang": "en", "question": "Sugarcane smut – whip like structure, what to do?", "expect_guide": "Sugarcane", "keywords": ["smut"]}
+{"id": "q064", "lang": "en", "question": "Grassy shoot disease in sugarcane", "expect_guide": "Sugarcane", "keywords": ["grassy shoot"]}
+{"id": "q065", "lang": "en", "question": "How to release Trichogramma in sugarcane?", "expect_guide": "Sugarcane", "keywords": ["trichogramma"]}
+{"id": "q066", "lang": "en", "question": "Termites damaging sugarcane setts", "expect_guide": "Sugarcane", "keywords": ["termite"]}
+{"id": "q067", "lang": "en", "question": "How to control rhinoceros beetle in coconut?", "expect_guide": "Coconut", "keywords": ["rhinoceros beetle"]}
+{"id": "q068", "lang": "en", "question": "Red palm weevil in coconut, how to manage?", "expect_guide": "Coconut", "keywords": ["red palm weevil"]}
+{"id": "q069", "lang": "en", "question": "Black headed caterpillar on coconut leaves", "expect_guide": "Coconut", "keywords": ["black headed caterpillar"]}
+{"id": "q070", "lang": "en", "question": "Eriophyid mite on coconut nuts", "expect_guide": "Coconut", "keywords": ["eriophyid mite"]}
+{"id": "q071", "lang": "en", "question": "Bud rot of coconut management", "expect_guide": "Coconut", "keywords": ["bud rot"]}
+{"id": "q072", "lang": "en", "question": "Stem bleeding disease in coconut", "expect_guide": "Coconut", "keywords": ["stem bleeding"]}
+{"id": "q073", "lang": "en", "question": "Ganoderma wilt in coconut", "expect_guide": "Coconut", "keywords": ["ganoderma"]}
+{"id": "q074", "lang": "en", "question": "Pheromone traps for coconut pests", "expect_guide": "Coconut", "keywords": ["pheromone"]}
+{"id": "q075", "lang": "ta", "question": "தக்காளியில் வெள்ளை ஈ கட்டுப்படுத்துவது எப்படி?", "expect_guide": "Tomato", "keywords": ["whitefly"]}
+{"id": "q076", "lang": "ta", "question": "நெல்லில் தண்டு துளைப்பான் கட்டுப்படுத்துவது எப்படி?", "expect_guide": "Rice", "keywords": ["stem borer"]}
+{"id": "q077", "lang": "ta", "question": "நெல்லில் குலை நோய் வந்தால் என்ன செய்வது?", "expect_guide": "Rice", "keywords": ["blast"]}
+{"id": "q078", "lang": "ta", "question": "நெல்லில் புகையான் தாக்குதல்", "expect_guide": "Rice", "keywords": ["planthopper"]}
+{"id": "q079", "lang": "ta", "question": "வாழையில் முடிக்கொத்து நோய்", "expect_guide": "Banana", "keywords": ["bunchy top"]}
+{"id": "q080", "lang": "ta", "question": "தென்னையில் சிவப்பு கூன் வண்டு கட்டுப்பாடு", "expect_guide": "Coconut", "keywords": ["red palm weevil"]}
+{"id": "q081", "lang": "ta", "question": "தென்னையில் காண்டாமிருக வண்டு", "expect_guide": "Coconut", "keywords": ["rhinoceros beetle"]}
+{"id": "q082", "lang": "ta", "question": "பருத்தியில் இளஞ்சிவப்பு காய்ப்புழு", "expect_guide": "Cotton", "keywords": ["pink bollworm"]}
+{"id": "q083", "lang": "ta", "question": "மிளகாயில் இலைப்பேன் கட்டுப்படுத்த என்ன செய்வது?", "expect_guide": "Chilli", "keywords": ["thrips"]}
+{"id": "q084", "lang": "ta", "question": "நிலக்கடலையில் இலைப்புள்ளி நோய்", "expect_guide": "Groundnut", "keywords": ["leaf spot", "tikka"]}
+{"id": "q085", "lang": "hi", "question": "टमाटर में सफेद मक्खी का नियंत्रण कैसे करें?", "expect_guide": "Tomato", "keywords": ["whitefly"]}
+{"id": "q086", "lang": "hi", "question": "धान में तना छेदक कीट का नियंत्रण कैसे करें?", "expect_guide": "Rice", "keywords": ["stem borer"]}
+{"id": "q087", "lang": "hi", "question": "धान में झोंका रोग", "expect_guide": "Rice", "keywords": ["blast"]}
+{"id": "q088", "lang": "hi", "question": "धान में भूरा फुदका", "expect_guide": "Rice", "keywords": ["planthopper"]}
+{"id": "q089", "lang": "hi", "question": "मिर्च में थ्रिप्स", "expect_guide": "Chilli", "keywords": ["thrips"]}
+{"id": "q090", "lang": "hi", "question": "कपास में गुलाबी सुंडी का प्रबंधन", "expect_guide": "Cotton", "keywords": ["pink bollworm"]}
+{"id": "q091", "lang": "hi", "question": "कपास में सफेद मक्खी", "expect_guide": "Cotton", "keywords": ["whitefly"]}
+{"id": "q092", "lang": "hi", "question": "नारियल में लाल ताड़ घुन", "expect_guide": "Coconut", "keywords": ["red palm weevil"]}
+{"id": "q093", "lang": "hi", "question": "केले में गुच्छा शीर्ष रोग", "expect_guide": "Banana", "keywords": ["bunchy top"]}
+{"id": "q094", "lang": "hi", "question": "गन्ने में दीमक", "expect_guide": "Sugarcane", "keywords": ["termite"]}
+{"id": "q095", "lang": "en", "question": "What is the price of gold today?", "expect_guide": null, "keywords": []}
+{"id": "q096", "lang": "en", "question": "Who won the cricket match yesterday?", "expect_guide": null, "keywords": []}
+{"id": "q097", "lang": "en", "question": "Write me a poem about the sea", "expect_guide": null, "keywords": []}
+{"id": "q098", "lang": "en", "question": "Which mobile phone should I buy?", "expect_guide": null, "keywords": []}
+{"id": "q099", "lang": "ta", "question": "இன்று சினிமா என்ன?", "expect_guide": null, "keywords": []}
+{"id": "q100", "lang": "hi", "question": "आज का क्रिकेट स्कोर क्या है?", "expect_guide": null, "keywords": []}

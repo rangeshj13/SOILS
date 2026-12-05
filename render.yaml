@@ -1,0 +1,42 @@
+# Render blueprint for the KisanMitra API (frontend goes to Vercel, database to Supabase).
+# Render > New > Blueprint > pick this repo. Fill in the "sync: false" values when asked.
+# Memory: the multilingual embedding model needs ~1 GB, so use the Standard plan (2 GB);
+# the 512 MB plans run out of memory.
+services:
+  - type: web
+    name: kisanmitra-api
+    runtime: docker
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    plan: standard
+    region: singapore
+    healthCheckPath: /health
+    envVars:
+      - key: DATABASE_URL          # Supabase > Connect > Session pooler, as postgresql+psycopg://...
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: CORS_ORIGINS          # your Vercel URL, e.g. https://kisanmitra.vercel.app
+        sync: false
+      - key: SUPABASE_URL          # https://<ref>.supabase.co (verifies phone-login tokens)
+        sync: false
+      - key: ADMIN_API_KEY
+        generateValue: true
+      - key: ADMIN_PHONES
+        sync: false
+      - key: LEAF_MODEL_URL        # where leaf_disease.onnx is hosted (e.g. Hugging Face Hub)
+        sync: false
+      - key: AUTO_CREATE_TABLES    # runs db/migrations on start (safe to repeat)
+        value: "true"
+      - key: AUTH_REQUIRED
+        value: "true"
+      - key: RUN_WORKER_IN_API     # one service processes PDF uploads too
+        value: "true"
+      - key: LLM_PROVIDERS         # no Ollama on Render
+        value: gemini,mock
+      - key: UPLOAD_DIR
+        value: /var/data/uploads
+    disk:
+      name: uploads
+      mountPath: /var/data
+      sizeGB: 1
