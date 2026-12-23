@@ -29,7 +29,7 @@ class Settings(BaseSettings):
     # Crop-guide search. "e5" = intfloat/multilingual-e5-small (384-d, en/ta/hi);
     # "hash" = tiny deterministic stand-in used by tests (no model download).
     embedding_backend: str = "e5"
-    retrieval_k: int = 4
+    retrieval_k: int = 6
     retrieval_min_score: float = 0.81  # cosine similarity; below this a chunk is not used
     chunk_words: int = 220
     chunk_overlap_words: int = 40

@@ -85,6 +85,37 @@ def test_search_finds_the_right_guide_and_page(client, admin):
     assert top["title"] == "Tomato IPM" and top["page"] == 2 and "whitefly" in top["snippet"]
 
 
+def test_keyword_match_lifts_the_passage_that_names_the_pest(monkeypatch):
+    """Embeddings that prefer a general passage must not hide the one naming the pest."""
+    from app.db import SessionLocal
+    from app.models import Chunk, Document
+    from app.services import retrieval
+
+    def vec(x):
+        return [x, (1 - x * x) ** 0.5] + [0.0] * 382
+
+    monkeypatch.setattr(retrieval, "embed_query", lambda q: vec(1.0))
+    with SessionLocal() as db:
+        doc = Document(title="Cotton guide", file_path="x.pdf", status="ready")
+        other = Document(title="Spraying safety", file_path="y.pdf", status="ready")
+        db.add_all([doc, other])
+        db.flush()
+        for i in range(10):
+            db.add(Chunk(document_id=other.id, page=i + 1, content=f"wear gloves near the sprayer {i}",
+                         embedding=vec(0.95 - i * 0.001)))
+        db.add(Chunk(document_id=doc.id, page=50, content="yellow sticky traps catch whiteflies and whitefly",
+                     embedding=vec(0.85)))
+        db.add(Chunk(document_id=doc.id, page=60, content="whitefly", embedding=vec(0.1)))
+        db.commit()
+        pages = [h["page"] for h in retrieval.search(db, ["whitefly in cotton"], k=3, min_score=0.5)]
+        assert 50 in pages
+        assert 60 not in pages  # a keyword match alone does not pass the minimum score
+        doc.status = "failed"
+        db.commit()
+        pages = [h["page"] for h in retrieval.search(db, ["whitefly in cotton"], k=3, min_score=0.5)]
+        assert pages == [1, 2, 3]  # the keyword index drops guides that are no longer ready
+
+
 def test_ask_returns_sources(client, admin, farmer):
     load_guide(client, admin, "Rice IPM", [PADDY])
     events = parse_sse(client.post("/ask", json={"farmer_id": farmer["id"],

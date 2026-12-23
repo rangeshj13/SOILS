@@ -15,6 +15,10 @@ RUN EMBEDDING_BACKEND=e5 DATABASE_URL=sqlite:// python -c "from app.services.emb
 
 COPY . .
 
+# Hugging Face Spaces run the container as uid 1000, not root: let it write the
+# downloaded leaf model, uploads and model caches.
+RUN mkdir -p /app/models /app/uploads && chmod -R a+rwX /app
+
 # Hosts like Render and Hugging Face Spaces pass the port in $PORT.
 EXPOSE 8000
 CMD ["sh", "-c", "uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-8000} --proxy-headers"]
